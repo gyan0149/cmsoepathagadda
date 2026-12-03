@@ -32,7 +32,12 @@ export function SchoolPageHeader({ title, subtitle }: { title: string; subtitle?
   const page = useLocation().pathname.split("/").filter(Boolean).pop() ?? "";
   const photos = school.photos ?? [];
   const slot = PAGE_PHOTO_ORDER.indexOf(page);
-  const photo = photos.length && slot >= 0 ? photos[slot % photos.length] : undefined;
+  const chosen = school.pagePhotos?.[page];
+  const photo = chosen
+    ? (photos.find((p) => p.src === chosen) ?? { src: chosen, caption: school.name })
+    : photos.length && slot >= 0
+      ? photos[slot % photos.length]
+      : undefined;
 
   return (
     <PageHeader

@@ -2,8 +2,9 @@ import { Link } from "react-router-dom";
 import { SchoolPageHeader } from "../components/SchoolPageHeader";
 import { PageBody, Section } from "../components/ui";
 import { ACTIVITIES, SCHOOL_DAYS } from "../data/activities";
+import { imageUrl } from "../data/schools";
 import { useLang } from "../i18n";
-import { useSchoolPath } from "../schoolContext";
+import { useSchool, useSchoolPath } from "../schoolContext";
 
 export function ActivityGrid({ limit }: { limit?: number }) {
   const { t } = useLang();
@@ -26,6 +27,7 @@ export function ActivityGrid({ limit }: { limit?: number }) {
 
 export function ActivitiesPage() {
   const { t } = useLang();
+  const activityPhotos = (useSchool().photos ?? []).filter((p) => p.activity);
   const to = useSchoolPath();
   return (
     <>
@@ -52,6 +54,16 @@ export function ActivitiesPage() {
             </ul>
           </Section>
           <Section title={t("Photos of our activities", "हमारी गतिविधियों की फ़ोटो")}>
+            {activityPhotos.length > 0 && (
+              <div className="mb-4 grid grid-cols-2 gap-3">
+                {activityPhotos.map((p) => (
+                  <figure key={p.src} className="overflow-hidden rounded-lg ring-1 ring-slate-200">
+                    <img src={imageUrl(p.src)} alt={p.caption} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                    <figcaption className="px-2 py-1.5 text-xs text-slate-600">{p.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
             <p className="text-slate-700">
               {t(
                 "Photos of sports day, functions and competitions at this school are added to the photo gallery.",
