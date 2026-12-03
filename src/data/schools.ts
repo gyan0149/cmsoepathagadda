@@ -6,12 +6,13 @@ export const SITE_ID = "cmsoepathagadda";
 export const SITE_UDISE = "20030701204";
 
 export const SCHOOL_LIST: SchoolBase[] = [
-  { slNo: 5, udise: "20030701204", district: "Chatra", block: "Pathalgadda", name: "CM SoE +2 JANTA HIGH SCHOOL PATHALGADDA", classFrom: 1, classTo: 12, hmName: "Shrawan Kumar", hmPhone: "7004085656" },
+  { slNo: 5, udise: "20030701204", district: "Chatra", block: "Pathalgadda", name: "CM SoE +2 JANTA HIGH SCHOOL PATHALGADDA", classFrom: 1, classTo: 12, hmName: "Dr. Shrawan Kumar", hmPhone: "7004085656" },
 ];
 
 const EXTRAS: Record<string, SchoolExtra> = {
   "20030701204": {
     village: "Pathalgadda",
+    totalTeachers: 41,
     bannerPhoto: "pth-school-building.jpg",
     photos: [
       { src: "pth-school-building.jpg", caption: "Our school building" },

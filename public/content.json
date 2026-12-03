@@ -1,1 +1,327 @@
-{"rev":0}
+{
+ "rev": 1,
+ "teachers": [
+  {
+   "id": "t01",
+   "name": "Dr. Shrawan Kumar",
+   "designation": "Principal (PGT)",
+   "subject": "Sanskrit",
+   "qualification": "MA, B.Ed, PhD"
+  },
+  {
+   "id": "t02",
+   "name": "Uday Prasad Kushwaha",
+   "designation": "PGT",
+   "subject": "Economics",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t03",
+   "name": "Sakal Deo Rana",
+   "designation": "PGT",
+   "subject": "Geography",
+   "qualification": "MA, B.Ed, NET"
+  },
+  {
+   "id": "t04",
+   "name": "Dr. Raj Kumar Singh",
+   "designation": "PGT",
+   "subject": "Hindi",
+   "qualification": "MA, B.Ed, PhD"
+  },
+  {
+   "id": "t05",
+   "name": "Kishore Kumar Das",
+   "designation": "PGT",
+   "subject": "Physics",
+   "qualification": "M.Sc, B.Ed"
+  },
+  {
+   "id": "t06",
+   "name": "Devashish Singh",
+   "designation": "PGT",
+   "subject": "Chemistry",
+   "qualification": "M.Sc, B.Ed"
+  },
+  {
+   "id": "t07",
+   "name": "Pramod Kumar",
+   "designation": "PGT",
+   "subject": "History",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t08",
+   "name": "Khushboo Kumari Rajwar",
+   "designation": "PGT",
+   "subject": "Commerce",
+   "qualification": "M.Com, B.Ed"
+  },
+  {
+   "id": "t09",
+   "name": "Pramod Kumar Sahu",
+   "designation": "PGT",
+   "subject": "English",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t10",
+   "name": "Amit Kumar Dubey",
+   "designation": "TGT",
+   "subject": "History / Civics",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t11",
+   "name": "Jaynarayan Ram",
+   "designation": "TGT",
+   "subject": "Economics",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t12",
+   "name": "Yadunandan Kumar",
+   "designation": "TGT",
+   "subject": "Geography",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t13",
+   "name": "Ram Ranjan",
+   "designation": "TGT",
+   "subject": "Biology / Chemistry",
+   "qualification": "M.Sc, B.Ed"
+  },
+  {
+   "id": "t14",
+   "name": "Subhash Sagar",
+   "designation": "TGT",
+   "subject": "English",
+   "qualification": "BA, B.Ed"
+  },
+  {
+   "id": "t15",
+   "name": "Indradeo Kumar",
+   "designation": "TGT",
+   "subject": "Mathematics / Physics",
+   "qualification": "M.Sc, B.Ed"
+  },
+  {
+   "id": "t16",
+   "name": "Shabana Azmi",
+   "designation": "TGT",
+   "subject": "Urdu",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t17",
+   "name": "Satyendra Kumar",
+   "designation": "Vocational Teacher",
+   "subject": "Tourism and Hospitality",
+   "qualification": "B.Sc, B.Ed, MA (Hotel Management)"
+  },
+  {
+   "id": "t18",
+   "name": "Vinod Kumar Dangi",
+   "designation": "Vocational Teacher",
+   "subject": "Media and Entertainment",
+   "qualification": "B.Sc, Diploma"
+  },
+  {
+   "id": "t19",
+   "name": "Kirani Yadaw",
+   "designation": "Vocational Teacher",
+   "subject": "IT and ITeS",
+   "qualification": "BA, D.El.Ed, B.Tech"
+  },
+  {
+   "id": "t20",
+   "name": "Kumari Sanjivani",
+   "designation": "Vocational Teacher",
+   "subject": "Beauty and Wellness",
+   "qualification": "BA"
+  },
+  {
+   "id": "t21",
+   "name": "Amit Baw",
+   "designation": "ICT Instructor",
+   "subject": "Computer (ICT)",
+   "qualification": "BCA, MCA"
+  },
+  {
+   "id": "t22",
+   "name": "Saraswati Kumari",
+   "designation": "Teacher",
+   "subject": "Artificial Intelligence (AI)",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t23",
+   "name": "Uday Kumar Sinha",
+   "designation": "TGT (Class 6–8)",
+   "subject": "Science",
+   "qualification": "B.Sc, MA, B.T."
+  },
+  {
+   "id": "t24",
+   "name": "Kamlesh Kumar",
+   "designation": "TGT (Class 6–8)",
+   "subject": "Social Science",
+   "qualification": "MA, B.T."
+  },
+  {
+   "id": "t25",
+   "name": "Vijay Prasad Dangi",
+   "designation": "Assistant Teacher (Class 1–8)",
+   "subject": "All subjects",
+   "qualification": "BA, B.T."
+  },
+  {
+   "id": "t26",
+   "name": "Sunil Kumar",
+   "designation": "Assistant Teacher (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "I.Sc, DPE, JTET"
+  },
+  {
+   "id": "t27",
+   "name": "Churaman Prajapati",
+   "designation": "Sahayak Acharya (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "I.A, DPE, JTET"
+  },
+  {
+   "id": "t28",
+   "name": "Jitan Ram",
+   "designation": "Sahayak Acharya (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE, JTET"
+  },
+  {
+   "id": "t29",
+   "name": "Suresh Dangi",
+   "designation": "Sahayak Acharya (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "I.A, DPE, JTET"
+  },
+  {
+   "id": "t30",
+   "name": "Kumari Neha",
+   "designation": "Sahayak Acharya (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "I.Sc, D.El.Ed, JTET"
+  },
+  {
+   "id": "t31",
+   "name": "Vidya Sagar Dangi",
+   "designation": "Sahayak Acharya (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE, JTET"
+  },
+  {
+   "id": "t32",
+   "name": "Pramod Kumar",
+   "designation": "Sahayak Adhyapak (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "BA, B.T."
+  },
+  {
+   "id": "t33",
+   "name": "Sarita Kumari",
+   "designation": "Sahayak Adhyapak (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE"
+  },
+  {
+   "id": "t34",
+   "name": "Bisheshwar Hazam",
+   "designation": "Sahayak Adhyapak (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE"
+  },
+  {
+   "id": "t35",
+   "name": "Sunita Kumari",
+   "designation": "Sahayak Adhyapak (Class 1–5)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE"
+  },
+  {
+   "id": "t36",
+   "name": "Ravindra Thakur",
+   "designation": "Sahayak Adhyapak (Class 6–8)",
+   "subject": "All subjects",
+   "qualification": "I.Sc, BA, DPE"
+  },
+  {
+   "id": "t37",
+   "name": "Arun Tiwari",
+   "designation": "Sahayak Adhyapak (Class 6–8)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE"
+  },
+  {
+   "id": "t38",
+   "name": "Sandeep Kumar",
+   "designation": "Sahayak Adhyapak (Class 6–8)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE, JTET"
+  },
+  {
+   "id": "t39",
+   "name": "Vijay Kumar Bhaskar",
+   "designation": "Sahayak Adhyapak (Class 6–8)",
+   "subject": "All subjects",
+   "qualification": "MA, B.Ed"
+  },
+  {
+   "id": "t40",
+   "name": "Kauleshwar Yadav",
+   "designation": "Sahayak Adhyapak (Class 6–8)",
+   "subject": "All subjects",
+   "qualification": "BA, DPE, JTET"
+  },
+  {
+   "id": "t41",
+   "name": "Rajesh Kumar Suman",
+   "designation": "Sahayak Adhyapak (Class 6–8)",
+   "subject": "All subjects",
+   "qualification": "I.Sc, BA, D.El.Ed"
+  },
+  {
+   "id": "t42",
+   "name": "Prashant Vaibhav",
+   "designation": "Lab Assistant",
+   "subject": "Science lab",
+   "qualification": "M.Sc"
+  },
+  {
+   "id": "t43",
+   "name": "Roshan Kumar",
+   "designation": "Lab Assistant",
+   "subject": "Science lab",
+   "qualification": "B.Sc"
+  },
+  {
+   "id": "t44",
+   "name": "Nawal Kishor Das",
+   "designation": "Lab Assistant",
+   "subject": "Science lab",
+   "qualification": "B.Sc"
+  },
+  {
+   "id": "t45",
+   "name": "Deepu Kumar Yadav",
+   "designation": "Lab Facilitator",
+   "subject": "Lab",
+   "qualification": "MA"
+  },
+  {
+   "id": "t46",
+   "name": "Gulam Rasul",
+   "designation": "Adeshpal (Office Attendant)",
+   "subject": "Office",
+   "qualification": "Matric"
+  }
+ ]
+}
