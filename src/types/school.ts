@@ -58,6 +58,8 @@ export interface SchoolExtra {
   infrastructure?: Partial<Record<InfraKey, InfraItem>>;
   // Answers for the CBSE mandatory disclosure table, keyed by question id (see MandatoryDisclosurePage).
   disclosure?: Record<string, string>;
+  // Certificates shown together on the Certificates page.
+  certificates?: Certificate[];
 }
 
 export interface ClassEnrolment {
@@ -150,4 +152,17 @@ export interface SubjectGroup {
   from: number;
   to: number;
   subjects: string[];
+}
+
+export interface Certificate {
+  // Matches an expected certificate id on the Certificates page, for example "building".
+  id: string;
+  title: string;
+  titleHi?: string;
+  number?: string;
+  date?: string;
+  issuer?: string;
+  validity?: string;
+  // File name under public/images/, a content/ path or a full URL.
+  file: string;
 }
