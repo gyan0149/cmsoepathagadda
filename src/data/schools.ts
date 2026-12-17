@@ -12,6 +12,7 @@ export const SCHOOL_LIST: SchoolBase[] = [
 const EXTRAS: Record<string, SchoolExtra> = {
   "20030701204": {
     village: "Pathalgadda",
+    villageHi: "पत्थलगड्डा",
     totalTeachers: 41,
     bannerPhoto: "pth-school-building.jpg",
     photos: [
